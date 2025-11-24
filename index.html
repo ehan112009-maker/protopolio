@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reyhan | Desain Grafis & Promosi Logo Modern</title>
+    <!-- Tailwind CSS CDN untuk styling cepat dan modern -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Menggunakan font Inter untuk tampilan profesional */
+        body {
+            font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            scroll-behavior: smooth; /* Smooth scroll untuk tautan anchor */
+        }
+        /* Styling untuk tombol utama */
+        .cta-button {
+            transition: all 0.3s ease;
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 15px -5px rgba(99, 102, 241, 0.5); /* Shadow ungu */
+        }
+        /* Styling tambahan untuk gambar portofolio */
+        .portfolio-card img {
+            transition: transform 0.4s ease;
+        }
+        .portfolio-card:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- 1. HEADER & NAVIGATION (Sticky) -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo/Nama Brand -->
+            <div class="text-2xl font-bold text-indigo-600">
+                <a href="#hero">VisualImpact</a>
+            </div>
+            <!-- Navigasi Utama -->
+            <nav class="hidden md:flex space-x-8 font-medium">
+                <a href="#layanan" class="text-gray-600 hover:text-indigo-600 transition duration-300">Layanan</a>
+                <a href="#portofolio" class="text-gray-600 hover:text-indigo-600 transition duration-300">Portofolio</a>
+                <a href="#tentang" class="text-gray-600 hover:text-indigo-600 transition duration-300">Tentang Kami</a>
+                <a href="#kontak" class="text-white bg-indigo-600 px-5 py-2 rounded-full hover:bg-indigo-700 transition duration-300 shadow-md">Hubungi</a>
+            </nav>
+            <!-- Mobile Menu Button (Placeholder) -->
+            <button class="md:hidden text-gray-600 hover:text-indigo-600">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION (Headline Utama) -->
+    <section id="hero" class="py-20 md:py-32 bg-gradient-to-br from-indigo-50 to-purple-100">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-7xl font-extrabold text-gray-900 mb-6 leading-snug">
+                Transformasi Visual Bisnis Anda
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-700 mb-10 max-w-4xl mx-auto">
+                Desain Grafis Profesional, **Logo Unik**, dan **Promosi Media Sosial** yang menciptakan dampak nyata dan pertumbuhan bisnis.
+            </p>
+            <a href="#kontak" class="cta-button inline-block bg-indigo-600 text-white text-xl font-semibold px-12 py-4 rounded-full shadow-xl hover:bg-indigo-700">
+                Mulai Proyek Sekarang →
+            </a>
+        </div>
+    </section>
+
+    <!-- 3. LAYANAN UNGGULAN -->
+    <section id="layanan" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-4">Apa yang Kami Tawarkan?</h2>
+            <p class="text-xl text-center text-gray-600 mb-16 max-w-2xl mx-auto">Solusi visual terpadu untuk membangun dan memperkuat merek Anda di era digital.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Kartu Layanan 1: Identitas Merek -->
+                <div class="text-center p-8 rounded-2xl shadow-xl hover:shadow-2xl transition duration-500 border-b-4 border-indigo-500 bg-white">
+                    <div class="text-5xl text-indigo-600 mb-5">
+                        <span role="img" aria-label="Logo Icon">🌟</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Identitas Merek Lengkap</h3>
+                    <p class="text-gray-600">Penciptaan logo tak terlupakan, panduan merek komprehensif (warna, font), dan konsistensi visual di semua platform.</p>
+                </div>
+                <!-- Kartu Layanan 2: Promosi Media Sosial -->
+                <div class="text-center p-8 rounded-2xl shadow-xl hover:shadow-2xl transition duration-500 border-b-4 border-purple-500 bg-white">
+                    <div class="text-5xl text-indigo-600 mb-5">
+                        <span role="img" aria-label="Social Media Icon">📸</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Promosi Media Sosial</h3>
+                    <p class="text-gray-600">Desain konten *feed*, *story*, dan visual iklan yang menarik, dioptimalkan untuk performa tinggi dan *engagement* maksimal.</p>
+                </div>
+                <!-- Kartu Layanan 3: Materi Pemasaran -->
+                <div class="text-center p-8 rounded-2xl shadow-xl hover:shadow-2xl transition duration-500 border-b-4 border-pink-500 bg-white">
+                    <div class="text-5xl text-indigo-600 mb-5">
+                        <span role="img" aria-label="Print Icon">📄</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Materi Pemasaran</h3>
+                    <p class="text-gray-600">Desain cetak (brosur, kartu nama) dan aset digital (e-book, presentasi) yang profesional dan berkelas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PORTOFOLIO SELECTION -->
+    <section id="portofolio" class="py-16 md:py-24 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-4">Karya Terbaik Kami</h2>
+            <p class="text-xl text-center text-gray-600 mb-16 max-w-3xl mx-auto">Lihat bagaimana kami mengubah ide klien menjadi solusi visual yang sukses.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Proyek 1: Toko Kopi Urban (Logo) -->
+                <div class="portfolio-card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://placehold.co/600x400/93C5FD/ffffff?text=Logo+Kafe+Modern" alt="Desain Logo Toko Kopi Urban" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Toko Kopi Urban</h3>
+                        <p class="text-indigo-600 text-sm font-medium mb-3">#Logo #Branding #F&B</p>
+                        <p class="text-gray-600">Penciptaan identitas merek yang hangat dan trendi untuk kafe baru di pusat kota.</p>
+                    </div>
+                </div>
+
+                <!-- Proyek 2: Jasa Digital X (Medsos) -->
+                <div class="portfolio-card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://placehold.co/600x400/A78BFA/ffffff?text=Template+Instagram+Agtk" alt="Template Media Sosial untuk Agensi Digital" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Jasa Digital X</h3>
+                        <p class="text-indigo-600 text-sm font-medium mb-3">#MediaSosial #Promosi #Konten</p>
+                        <p class="text-gray-600">Desain template dan visual iklan digital yang terstruktur untuk konversi *leads*.</p>
+                    </div>
+                </div>
+
+                <!-- Proyek 3: Skincare Purity (Packaging) -->
+                <div class="portfolio-card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://placehold.co/600x400/FDBA74/ffffff?text=Kemasan+Skincare+Alami" alt="Desain Kemasan Produk Skincare Alami" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Skincare Alami Purity</h3>
+                        <p class="text-indigo-600 text-sm font-medium mb-3">#Packaging #Produk #Kosmetik</p>
+                        <p class="text-gray-600">Desain kemasan yang minimalis dan premium, menonjolkan citra produk alami.</p>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#kontak" class="text-indigo-600 font-bold text-lg hover:underline transition duration-300">
+                    Lihat Lebih Banyak Proyek Kami →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. TENTANG KAMI / PROSES KERJA -->
+    <section id="tentang" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-4">Filosofi & Proses Kerja</h2>
+            <p class="text-xl text-center text-gray-600 mb-16 max-w-2xl mx-auto">Kami memastikan setiap desain memiliki strategi di baliknya.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 text-center">
+                <!-- Langkah 1 -->
+                <div class="p-6 rounded-xl border-2 border-indigo-200">
+                    <div class="text-4xl font-extrabold text-indigo-600 mb-2">01.</div>
+                    <h3 class="text-xl font-semibold mb-2">Briefing Mendalam</h3>
+                    <p class="text-gray-600 text-sm">Memahami tujuan bisnis, target audiens, dan visi unik merek Anda.</p>
+                </div>
+                <!-- Langkah 2 -->
+                <div class="p-6 rounded-xl border-2 border-indigo-200">
+                    <div class="text-4xl font-extrabold text-indigo-600 mb-2">02.</div>
+                    <h3 class="text-xl font-semibold mb-2">Konsep Kreatif</h3>
+                    <p class="text-gray-600 text-sm">Mengembangkan beberapa draf konsep logo atau visual yang paling sesuai.</p>
+                </div>
+                <!-- Langkah 3 -->
+                <div class="p-6 rounded-xl border-2 border-indigo-200">
+                    <div class="text-4xl font-extrabold text-indigo-600 mb-2">03.</div>
+                    <h3 class="text-xl font-semibold mb-2">Revisi & Umpan Balik</h3>
+                    <p class="text-gray-600 text-sm">Kolaborasi erat untuk menyempurnakan desain hingga benar-benar sempurna.</p>
+                </div>
+                <!-- Langkah 4 -->
+                <div class="p-6 rounded-xl border-2 border-indigo-200">
+                    <div class="text-4xl font-extrabold text-indigo-600 mb-2">04.</div>
+                    <h3 class="text-xl font-semibold mb-2">Finalisasi & File</h3>
+                    <p class="text-gray-600 text-sm">Penyerahan semua file desain (Vektor, PNG, dsb.) siap digunakan di semua media.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. KONTAK & CTA AKHIR -->
+    <section id="kontak" class="py-16 md:py-24 bg-indigo-700">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Mari Ciptakan Visual yang Kuat Bersama</h2>
+            <p class="text-xl text-indigo-200 mb-12 max-w-3xl mx-auto">
+                Sampaikan detail proyek Anda dan mari kita diskusikan bagaimana desain dapat meningkatkan merek Anda.
+            </p>
+            
+            <form action="#" method="POST" class="max-w-xl mx-auto bg-white p-8 rounded-xl shadow-2xl">
+                <input type="text" placeholder="Nama Lengkap Anda" required class="w-full p-3 mb-4 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <input type="email" placeholder="Email (Untuk Balasan)" required class="w-full p-3 mb-4 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <select class="w-full p-3 mb-4 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    <option value="">Saya Tertarik Dengan...</option>
+                    <option value="logo">Desain Logo & Branding</option>
+                    <option value="medsos">Promosi Media Sosial</option>
+                    <option value="lainnya">Lainnya (Kemasan, Cetak, dll.)</option>
+                </select>
+                <textarea placeholder="Jelaskan Proyek Anda Secara Singkat" rows="4" required class="w-full p-3 mb-6 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+                
+                <button type="submit" class="w-full cta-button bg-indigo-600 text-white text-lg font-semibold px-8 py-3 rounded-full hover:bg-indigo-800 shadow-lg">
+                    Kirim Pesan
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <!-- Kolom 1: Tentang Kami Singkat -->
+            <div>
+                <h4 class="text-2xl font-bold mb-4 text-indigo-400">VisualImpact</h4>
+                <p class="text-gray-400 text-sm">Mewujudkan visi merek Anda menjadi realitas visual yang powerful dan menarik.</p>
+            </div>
+            <!-- Kolom 2: Tautan Cepat -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Peta Situs</h4>
+                <ul class="space-y-2 text-gray-400">
+                    <li><a href="#layanan" class="hover:text-indigo-400">Layanan</a></li>
+                    <li><a href="#portofolio" class="hover:text-indigo-400">Portofolio</a></li>
+                    <li><a href="#tentang" class="hover:text-indigo-400">Tentang</a></li>
+                </ul>
+            </div>
+            <!-- Kolom 3: Info Kontak -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Kontak Kami</h4>
+                <ul class="space-y-2 text-gray-400">
+                    <li>Email: info@visualimpact.com</li>
+                    <li>Telepon: +62 812-XXXX-XXXX</li>
+                </ul>
+            </div>
+            <!-- Kolom 4: Media Sosial -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Ikuti Kami</h4>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-indigo-400 transition">IG</a>
+                    <a href="#" class="text-gray-400 hover:text-indigo-400 transition">FB</a>
+                    <a href="#" class="text-gray-400 hover:text-indigo-400 transition">LI</a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-8 pt-6 border-t border-gray-800 text-center text-gray-500 text-sm">
+            &copy; 2025 VisualImpact. Hak Cipta Dilindungi.
+        </div>
+    </footer>
+
+</body>
+</html>
